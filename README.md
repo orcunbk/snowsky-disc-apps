@@ -2,7 +2,7 @@
 
 Nine standalone apps and games for the round 360 × 360 SNOWSKY DISC. An optional Sunday-first calendar can be installed alongside the Monday-first version.
 
-![The nine launcher icons](images/collection.png)
+![The nine launcher icons](images/disc-nine.png)
 
 **[Download all nine apps](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.1/DISC-English.zip)** · [Sunday-first calendar](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.1/Calendar-Sunday-English.zip) · [SHA-256 checksums](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.1/SHA256SUMS.txt)
 
