@@ -1,10 +1,10 @@
 # SNOWSKY DISC · English collection
 
-Ten standalone apps and games for the round 360 × 360 SNOWSKY DISC. An optional Sunday-first calendar can be installed alongside the Monday-first version.
+Nine standalone apps and games for the round 360 × 360 SNOWSKY DISC. An optional Sunday-first calendar can be installed alongside the Monday-first version.
 
-![The ten launcher icons](images/collection.png)
+![The nine launcher icons](images/collection.png)
 
-**[Download all ten apps](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.0/DISC-English.zip)** · [Sunday-first calendar](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.0/Calendar-Sunday-English.zip) · [SHA-256 checksums](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.0/SHA256SUMS.txt)
+**[Download all nine apps](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.1/DISC-English.zip)** · [Sunday-first calendar](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.1/Calendar-Sunday-English.zip) · [SHA-256 checksums](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.1/SHA256SUMS.txt)
 
 ## Install
 
@@ -23,7 +23,6 @@ Use firmware with third-party app support. See the [DISC SDK installation guide]
 | [Pomodoro](apps/pomodoro) | Alternate focus sessions with short and long breaks. Resume a saved session. |
 | [Calendar](apps/calendar) | Browse months and return to today. Weeks start on Monday. |
 | [Weather](apps/weather) | Find a location and check current conditions and the seven-day forecast over Wi-Fi. |
-| [News](apps/haber) | Browse Turkey, World, Technology and Economy. Controls are in English. Articles stay in the original Turkish from BBC Türkçe, DW Türkçe, LOG and Teknoblog. |
 | [Breathe](apps/nefes) | Follow paced breathing, meditation and body scans with optional ocean, rain, storm or bell audio. |
 
 ### Set an alarm
@@ -53,7 +52,7 @@ Tap the score to pause either arcade game. Tap again to resume. A rightward swip
 
 ## Compatibility and testing
 
-The apps read the stock screen rotation setting at launch. Weather and News try to reconnect to saved Wi-Fi and leave it active on exit. Set up a saved network in the stock interface first. The firmware can independently affect connectivity and power management.
+The apps read the stock screen rotation setting at launch. Weather tries to reconnect to saved Wi-Fi and leaves it active on exit. Set up a saved network in the stock interface first. The firmware can independently affect connectivity and power management.
 
 Local checks covered the package contents, calendar offsets, alarm scheduling and arcade control logic. These English builds have not been installed on hardware. Verify orientation, backlight wake, audio and Wi-Fi on your own firmware. The previews use sample data.
 

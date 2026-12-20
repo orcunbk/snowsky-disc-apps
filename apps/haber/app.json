@@ -1,9 +1,0 @@
-{
-  "schema_version": 1,
-  "name": "News",
-  "icon": "icon.png",
-  "executable": "haber",
-  "audio_mode": "self",
-  "power_manage": "y",
-  "long_press_exit": "y"
-}
