@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "name": "Music Quiz",
+  "icon": "icon.png",
+  "executable": "musicquiz",
+  "audio_mode": "self",
+  "power_manage": "y",
+  "long_press_exit": "y"
+}
+
+

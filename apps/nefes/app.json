@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "name": "Breathe",
+  "icon": "icon.png",
+  "executable": "nefes",
+  "audio_mode": "self",
+  "power_manage": "y",
+  "long_press_exit": "y"
+}

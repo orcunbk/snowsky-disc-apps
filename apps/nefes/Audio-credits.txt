@@ -1,0 +1,12 @@
+Ocean: Sea waves.wav by Ganesh Mohan T, 6 January 2024
+https://commons.wikimedia.org/wiki/File:Sea_waves.wav
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+Trimmed, loop crossfaded and level adjusted. The adapted sea.pcm uses the same license.
+
+Rain: Rain (1).ogg by ezwa, PDSounds 682, public domain
+https://commons.wikimedia.org/wiki/File:Rain_(1).ogg
+Storm: Rain and thunder.ogg by User:Caesar, Sundbyberg, 2006, public domain
+https://commons.wikimedia.org/wiki/File:Rain_and_thunder.ogg
+Bell: SingingBowl1.ogg by BambooBeast, 2008, public domain
+https://commons.wikimedia.org/wiki/File:SingingBowl1.ogg
+All tracks converted to 48 kHz, 16-bit stereo PCM with volume and fade adjustments.
