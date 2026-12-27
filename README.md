@@ -4,7 +4,7 @@ Nine standalone apps and games for the round 360 × 360 SNOWSKY DISC. An optiona
 
 ![The nine launcher icons](images/disc-nine.png)
 
-**[Download all nine apps](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.1/DISC-English.zip)** · [Sunday-first calendar](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.1/Calendar-Sunday-English.zip) · [SHA-256 checksums](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.1/SHA256SUMS.txt)
+**[Download all nine apps](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.2/DISC-English.zip)** · [Sunday-first calendar](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.2/Calendar-Sunday-English.zip) · [SHA-256 checksums](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.2/SHA256SUMS.txt)
 
 ## Install
 
@@ -52,7 +52,7 @@ Tap the score to pause either arcade game. Tap again to resume. A rightward swip
 
 ## Compatibility and testing
 
-The apps read the stock screen rotation setting at launch. Weather tries to reconnect to saved Wi-Fi and leaves it active on exit. Set up a saved network in the stock interface first. The firmware can independently affect connectivity and power management.
+The apps follow the DISC screen rotation setting. Short-press the power button to turn the display off or back on. When Wi-Fi was enabled before launch, the apps try to restore the connection on exit. Weather also reconnects to saved Wi-Fi at startup. Reconnection can take a few seconds. Set up a saved network in the stock interface first. The firmware can independently affect connectivity and power management.
 
 Local checks covered the package contents, calendar offsets, alarm scheduling and arcade control logic. These English builds have not been installed on hardware. Verify orientation, backlight wake, audio and Wi-Fi on your own firmware. The previews use sample data.
 
