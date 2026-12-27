@@ -1,10 +1,10 @@
 # SNOWSKY DISC · English collection
 
-Nine standalone apps and games for the round 360 × 360 SNOWSKY DISC. An optional Sunday-first calendar can be installed alongside the Monday-first version.
+Ten standalone apps and games for the round 360 × 360 SNOWSKY DISC. An optional Sunday-first calendar can be installed alongside the Monday-first version.
 
 ![The nine launcher icons](images/disc-nine.png)
 
-**[Download all nine apps](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.2/DISC-English.zip)** · [Sunday-first calendar](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.2/Calendar-Sunday-English.zip) · [SHA-256 checksums](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.0.2/SHA256SUMS.txt)
+**[Download all ten apps](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.1.0/DISC-English.zip)** · [Sunday-first calendar](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.1.0/Calendar-Sunday-English.zip) · [SHA-256 checksums](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.1.0/SHA256SUMS.txt)
 
 ## Install
 
@@ -22,8 +22,21 @@ Use firmware with third-party app support. See the [DISC SDK installation guide]
 | [Timer](apps/timer) | Use a countdown, stopwatch and four alarm slots with weekday selection, shuffle music, a chime and five-minute snooze. |
 | [Pomodoro](apps/pomodoro) | Alternate focus sessions with short and long breaks. Resume a saved session. |
 | [Calendar](apps/calendar) | Browse months and return to today. Weeks start on Monday. |
+| [AirPlay](apps/dalga) | Stream local music to a compatible Wi-Fi receiver. See [setup and screenshots](#airplay). |
 | [Weather](apps/weather) | Find a location and check current conditions and the seven-day forecast over Wi-Fi. |
 | [Breathe](apps/nefes) | Follow paced breathing, meditation and body scans with optional ocean, rain, storm or bell audio. |
+
+### AirPlay
+
+![Device picker, music library and playback with sample data](images/airplay.png)
+
+[Download AirPlay only](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.1.0/AirPlay-English.zip) · [Source and build notes](https://github.com/orcunbk/snowsky-disc-apps/releases/download/v1.1.0/AirPlay-English-source.zip)
+
+Connect the DISC and speaker to the same Wi-Fi network with local discovery enabled. Select a receiver, then browse albums, artists or songs from the DISC music library. Run the system music scan first if tracks are missing. Use Shuffle All to play the library in random order.
+
+Tap the lower-left AirPlay icon or the receiver name during playback to switch speakers. Switching stops playback. The outer ring shows track progress. The volume bar controls the receiver. The display turns off after 30 seconds of inactivity. Press the power button briefly to wake it.
+
+Discovery does not guarantee playback. Receivers requiring a PIN or password cannot be paired. This independent app uses [Saundo](https://github.com/4202217/saundo) under GPLv3 and is unaffiliated with Apple.
 
 ### Set an alarm
 
@@ -52,7 +65,7 @@ Tap the score to pause either arcade game. Tap again to resume. A rightward swip
 
 ## Compatibility and testing
 
-The apps follow the DISC screen rotation setting. Short-press the power button to turn the display off or back on. When Wi-Fi was enabled before launch, the apps try to restore the connection on exit. Weather also reconnects to saved Wi-Fi at startup. Reconnection can take a few seconds. Set up a saved network in the stock interface first. The firmware can independently affect connectivity and power management.
+The apps follow the DISC screen rotation setting. Short-press the power button to turn the display off or back on. When Wi-Fi was enabled before launch, the apps try to restore the connection on exit. Weather and AirPlay also reconnect to saved Wi-Fi at startup. Reconnection can take a few seconds. Set up a saved network in the stock interface first. The firmware can independently affect connectivity and power management.
 
 Local checks covered the package contents, calendar offsets, alarm scheduling and arcade control logic. These English builds have not been installed on hardware. Verify orientation, backlight wake, audio and Wi-Fi on your own firmware. The previews use sample data.
 
